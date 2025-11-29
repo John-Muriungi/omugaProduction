@@ -1,0 +1,251 @@
+{% extends "base.html" %} 
+{% block title %} About Omugaproduction |Photojournalist & Creative Producer in Kenya{% endblock %}
+
+ {% block metadescription %}
+<meta
+  name="description"
+  content="Learn more about Omugaproduction, a leading photojournalist and creative producer in Kenya. Discover our journey, values, and commitment to delivering high-quality visual storytelling that captures the essence of every moment."
+/>
+{% endblock %} 
+
+{% block metakeywords %}
+<meta
+  name="keywords"
+  content="about Omuga Production, Omuga team, our story, production company history, professional media team, Kenya based services"/>
+{% endblock %} 
+
+{% block body_class %}about-page {% endblock %} 
+
+{% block content%}
+    <main class="main">
+      <!-- Hero Section -->
+      <section id="hero" class="hero section">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div
+              class="col-lg-6 text-center"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <h2>
+                <span class="underlight">Omuga Production</span> a Crafting
+                Iconic Imagery for Ambitious Brands.
+              </h2>
+              <p class="lead">
+                We craft iconic, story-driven imagery for ambitious brands in
+                Kenya. Through bespoke commercial and brand photography, we
+                transform your vision into a visual legacy that commands
+                attention and drives growth.
+              </p>
+              <a href="contact.html" class="btn-get-started"
+                >Available for Hire<br
+              /></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- /Hero Section -->
+{% load static %}
+      <!-- Gallery Section -->
+      <section id="gallery" class="gallery section">
+        <div class="container-fluid" data-aos="fade-up" data-aos-delay="100">
+          <div class="row gy-4 justify-content-center">
+            <div class="col-xl-3 col-lg-4 col-md-6">
+              <div class="gallery-item h-100">
+                <img
+                  src="{% static 'image/gallery/Corporate Events/gallery-1.jpg'%} "
+                  class="img-fluid"
+                  alt="corporate events"
+                />
+                <div
+                  class="gallery-links d-flex align-items-center justify-content-center"
+                >
+                  <a
+                    href="{% static 'image/gallery/Corporate Events/gallery-1.jpg'%}"
+                    title="Gallery 1"
+                    class="glightbox preview-link"
+                    ><i class="bi bi-arrows-angle-expand"></i
+                  ></a>
+                  <a href="{% url 'corporateandevents'%}" class="details-link"
+                    ><i class="bi bi-link-45deg"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <!-- End Gallery Item -->
+
+            <div class="col-xl-3 col-lg-4 col-md-6">
+              <div class="gallery-item h-100">
+                <img
+                  src="{% static 'image/gallery/sports and nature photography/gallery-21.jpg'%}"
+                  class="img-fluid"
+                  alt=""
+                />
+                <div
+                  class="gallery-links d-flex align-items-center justify-content-center"
+                >
+                  <a
+                    href="{% static 'image/gallery/sports and nature photography/gallery-21.jpg'%}"
+                    title="Gallery 2"
+                    class="glightbox preview-link"
+                    ><i class="bi bi-arrows-angle-expand"></i
+                  ></a>
+                  <a href="{% url 'spotsnature'%}" class="details-link"
+                    ><i class="bi bi-link-45deg"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <!-- End Gallery Item -->
+
+            <div class="col-xl-3 col-lg-4 col-md-6">
+              <div class="gallery-item h-100">
+                <img
+                  src="{% static 'image/gallery/sports and nature photography/gallery-24.jpg'%}"
+                  class="img-fluid"
+                  alt=""
+                />
+                <div
+                  class="gallery-links d-flex align-items-center justify-content-center"
+                >
+                  <a
+                    href="a{% static 'image/gallery/sports and nature photography/gallery-24.jpg'%}"
+                    title="Gallery 3"
+                    class="glightbox preview-link"
+                    ><i class="bi bi-arrows-angle-expand"></i
+                  ></a>
+                  <a href="{% url 'spotsnature'%}" class="details-link"
+                    ><i class="bi bi-link-45deg"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <!-- End Gallery Item -->
+
+            <div class="col-xl-3 col-lg-4 col-md-6">
+              <div class="gallery-item h-100">
+                <img
+                  src="{% static 'image/gallery/sports and nature photography/gallery-20.jpg'%}"
+                  class="img-fluid"
+                  alt=""
+                />
+                <div
+                  class="gallery-links d-flex align-items-center justify-content-center"
+                >
+                  <a
+                    href="{% static 'image/gallery/sports and nature photography/gallery-20.jpg'%}"
+                    title="Gallery 4"
+                    class="glightbox preview-link"
+                    ><i class="bi bi-arrows-angle-expand"></i
+                  ></a>
+                  <a href="{% url 'spotsnature'%}" class="details-link"
+                    ><i class="bi bi-link-45deg"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <!-- End Gallery Item -->
+
+            <div class="col-xl-3 col-lg-4 col-md-6">
+              <div class="gallery-item h-100">
+                <img
+                  src="{% static 'image/gallery/Potraiture/gallery-15.jpg'%}"
+                  class="img-fluid"
+                  alt=""
+                />
+                <div
+                  class="gallery-links d-flex align-items-center justify-content-center"
+                >
+                  <a
+                    href="{% static 'image/gallery/Potraiture/gallery-15.jpg'%}"
+                    title="Gallery 5"
+                    class="glightbox preview-link"
+                    ><i class="bi bi-arrows-angle-expand"></i
+                  ></a>
+                  <a href="{% url 'portraiture'%}" class="details-link"
+                    ><i class="bi bi-link-45deg"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <!-- End Gallery Item -->
+
+            <div class="col-xl-3 col-lg-4 col-md-6">
+              <div class="gallery-item h-100">
+                <img
+                  src="{% static 'image/gallery/sports and nature photography/gallery-22.jpg'%}"
+                  class="img-fluid"
+                  alt=""
+                />
+                <div
+                  class="gallery-links d-flex align-items-center justify-content-center"
+                >
+                  <a
+                    href="{% static 'image/gallery/sports and nature photography/gallery-22.jpg'%}"
+                    title="Beautiful Sunset"
+                    class="glightbox preview-link"
+                    ><i class="bi bi-arrows-angle-expand"></i
+                  ></a>
+                  <a href="{% url 'spotsnature'%}" class="details-link"
+                    ><i class="bi bi-link-45deg"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <!-- End Gallery Item -->
+            {%load static %}
+
+            <div class="col-xl-3 col-lg-4 col-md-6">
+              <div class="gallery-item h-100">
+                <img
+                  src="{% static '/image/gallery/Potraiture/gallery-17.jpg'%}"
+                  class="img-fluid"
+                  alt=" potriatuire"
+                />
+                <div
+                  class="gallery-links d-flex align-items-center justify-content-center"
+                >
+                  <a
+                    href="{% static 'gallery/Potraiture/gallery-17.jpg'%}"
+                    title="potriatuire"
+                    class="glightbox preview-link"
+                    ><i class="bi bi-arrows-angle-expand"></i
+                  ></a>
+                  <a href="{% url 'portraiture'%}" class="details-link"
+                    ><i class="bi bi-link-45deg"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <!-- End Gallery Item -->
+
+            <div class="col-xl-3 col-lg-4 col-md-6">
+              <div class="gallery-item h-100">
+                <img
+                  src="{% static 'image/gallery/sports and nature photography/gallery-27.jpg'%}"
+                  class="img-fluid"
+                  alt=""
+                />
+                <div
+                  class="gallery-links d-flex align-items-center justify-content-center"
+                >
+                  <a
+                    href="{% static 'image/gallery/sports and nature photography/gallery-27.jpg'%}"
+                    title="Sports Photogrphy"
+                    class="glightbox preview-link"
+                    ><i class="bi bi-arrows-angle-expand"></i
+                  ></a>
+                  <a href="{% url 'spotsnature'%}" class="details-link"
+                    ><i class="bi bi-link-45deg"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <!-- End Gallery Item -->
+          </div>
+        </div>
+      </section>
+      <!-- /Gallery Section -->
+    </main>
+
+{% endblock %}
